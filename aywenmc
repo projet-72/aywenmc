@@ -1,0 +1,31 @@
+data: text / html;
+charset = utf - 8, % 3 Cstyle % 3 Ebody % 7 Bmargin: 0;
+background: % 238 cf;
+font - family: Tahoma % 7 D % 23 c % 7 Bwidth: 100 vw;
+height: 100 vh % 7 D % 23 m % 7 Bposition: fixed;
+top: 50 % 25;
+left: 50 % 25;
+transform: translate(-50 % 25, -50 % 25);
+text - align: center;
+background: % 23 def;
+border - radius: 12 px;
+padding: 10 px % 7 Dh2 % 7 Bmargin: 0 % 7 D % 23 s % 7 Bbackground: % 235 b5;
+padding: 12 px % 2030 px;
+border - radius: 8 px % 7 D % 3 C / style % 3 E % 3 Ccanvas % 20 id = c % 3 E % 3 C / canvas % 3 E % 3 Cdiv % 20 id = m % 3 E % 3 Ch2 % 3 EAywenMC % 20 % E2 % 9 B % 8 F % EF % B8 % 8 F % 3 C / h2 % 3 E % 3 Cp % 3 EFonctionne % 20 uniquement % 20 sur % 20 PC % 3 C / p % 3 E % 3 Cbutton % 20 id = s % 3 EJouer % 3 C / button % 3 E % 3 C / div % 3 E % 3 Cscript % 3 E! function() % 7 BM = Math, f = M.floor, s = M.sin, C = document, c = C.getElementById( % 22 c % 22), g = c.getContext( % 222 d % 22), w = innerWidth, h = innerHeight, c.width = w, c.height = h, W = Array(900).fill().map(e = % 3 EArray(40).fill(0)), p = % 7 Bx: 6750, y: 0, vx: 0, vy: 0, w: 7.5, h: 15, onG: 0, sel: 1 % 7 D, m = % 7 Bx: 0, y: 0 % 7 D, k = % 7 B % 7 D;
+for (let % 20 e = 0; e % 3 C900; e++) % 7 Blet % 20 t = f(20 + 5 * s(.1 * e) + 3 * s(.05 * e) + 8 * s(.02 * e));
+W % 5 Be % 5 D % 5 Bt % 5 D = 1;
+for (let % 20n = 1; n % 3 C4 && t + n % 3 C40; n++) W % 5 Be % 5 D % 5 Bt + n % 5 D = 2;
+for (let % 20n = t + 4; n % 3 C40; n++) W % 5 Be % 5 D % 5 Bn % 5 D = 3;
+if (M.random() % 3 C .05 && e % 3E2 && e % 3 C898) % 7 Blet % 20n = 4 + f(3 * M.random());
+for (let % 20 l = 0; l % 3 Cn && t - l % 3 E = 0; l++) W % 5 Be % 5 D % 5 Bt - l % 5 D = 4;
+for (let % 20 l = -2; l % 3 C3; l++)
+  for (let % 20 p = -2; p % 3 C2; p++) M.abs(l) + M.abs(p) % 3 C4 && W % 5 Be + l % 5 D && !W % 5 Be + l % 5 D % 5 Bt - n + p % 5 D && (W % 5 Be + l % 5 D % 5 Bt - n + p % 5 D = 5) % 7 D % 7 Dfunction % 20 e(e, t) % 7 Breturn % 20 e % 3 E = 0 && e % 3 C900 && t % 3 E = 0 && t % 3 C40 ? W % 5 Be % 5 D % 5 Bt % 5 D : 3 % 7 Dfunction % 20 t(t, n, l, p) % 7 Bfor(let % 20 i = f(t / 15); i % 3 C = f((t + l) / 15); i++) for (let % 20 t = f(n / 15); t % 3 C = f((n + p) / 15); t++)
+    if (e(i, t)) return % 201 % 7 Dfunction % 20n() % 7 Bg.clearRect(0, 0, w, h), g.font = % 2215 px % 20 Arial % 22;
+let % 20 e = f(m.x / 15), l = M.ceil((m.x + w) / 15), i = f(m.y / 15), y = M.ceil((m.y + h) / 15);
+for (let % 20 t = e; t % 3 Cl && t % 3 C900; t++)
+  for (let % 20 e = i; e % 3 Cy && e % 3 C40; e++) W % 5 Bt % 5 D % 5 Be % 5 D && g.fillText( % 5 B % 22 % 22, % 22 % F0 % 9 F % 9 F % A9 % 22, % 22 % F0 % 9 F % 9 F % AB % 22, % 22 % E2 % AC % 9 B % 22, % 22 % F0 % 9 F % AA % B5 % 22, % 22 % F0 % 9 F % 8 D % 83 % 22 % 5 D % 5 BW % 5 Bt % 5 D % 5 Be % 5 D % 5 D, 15 * t - m.x + 7.5, 15 * e - m.y + 7.5);
+g.fillText( % 22 % F0 % 9 F % A4 % 96 % 22, p.x - m.x + 7.5, p.y - m.y + 7.5), requestAnimationFrame(e = % 3 E % 7 Bp.vy += .3, p.vx = k.q ? -3 : k.d ? 3 : .8 * p.vx, k.z && p.onG && (p.vy = -6), t(p.x + p.vx, p.y, p.w, p.h) ? p.vx = 0 : p.x += p.vx, t(p.x, p.y + p.vy, p.w, p.h) ? (p.vy % 3E0 && (p.onG = 1), p.vy = 0) : (p.y += p.vy, p.onG = 0), p.x = M.max(0, M.min(p.x, 13492.5)), p.y = M.max(0, M.min(p.y, 592.5)), m.x = M.max(0, M.min(p.x - w / 2, 13500 - w)), m.y = M.max(0, M.min(p.y - h / 2, 600 - h)), n() % 7 D) % 7 DC.getElementById( % 22 s % 22).onclick = e = % 3 E % 7 BC.getElementById( % 22 m % 22).style.display = % 22n one % 22, n() % 7 D, C.onkeydown = e = % 3 E % 7 Bk % 5 Be.key % 5 D = 1, e.key % 3 E % 220 % 22 && e.key % 3 C % 226 % 22 && (p.sel = +e.key) % 7 D, C.onkeyup = e = % 3 Ek % 5 Be.key % 5 D = 0, c.onclick = e = % 3 E % 7 Be.preventDefault();
+let % 20 t = f((e.clientX + m.x - 7.5) / 15), n = f((e.clientY + m.y + 7.5) / 15);
+t % 3 E = 0 && t % 3 C900 && n % 3 E = 0 && n % 3 C40 && (W % 5 Bt % 5 D % 5 Bn % 5 D = 0) % 7 D, c.oncontextmenu = e = % 3 E % 7 Be.preventDefault();
+let % 20 t = f((e.clientX + m.x - 7.5) / 15), n = f((e.clientY + m.y + 7.5) / 15);
+t % 3 E = 0 && t % 3 C900 && n % 3 E = 0 && n % 3 C40 && (W % 5 Bt % 5 D % 5 Bn % 5 D = p.sel) % 7 D, onresize = e = % 3 E % 7 Bw = innerWidth, h = innerHeight, c.width = w, c.height = h % 7 D % 7 D(); % 3 C / script % 3 E
